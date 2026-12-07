@@ -15,6 +15,8 @@ npm run dev
 
 Workflow `.github/workflows/deploy.yml` buduje projekt i wgrywa `dist` na GitHub Pages przy każdym pushu do `main`.
 
+W repozytorium trzeba raz ustawić źródło: Settings → Pages → Build and deployment → Source: **GitHub Actions**. Potem w zakładce Actions uruchom ponownie „Deploy to GitHub Pages”.
+
 ```bash
 npm run build
 ```
